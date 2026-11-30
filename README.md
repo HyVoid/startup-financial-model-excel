@@ -1,170 +1,196 @@
 [ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
 
 # Startup Financial Model Excel Template & 5-Year Unit Economics Calculator
+<img width="1920" height="790" alt="Startup Financial Model Excel Template Preview" src="https://github.com/user-attachments/assets/eee8e328-ec24-495c-b57e-c9ccbc42952b" />
 
-<img width="1920" height="790" alt="Startup Financial Model Excel Template Dashboard Preview" src="https://github.com/user-attachments/assets/eee8e328-ec24-495c-b57e-c9ccbc42952b" />
-
+[![Price: Free / Pay What You Want](https://img.shields.io/badge/Price-Free%20%2F%20Pay%20What%20You%20Want-16A34A)](https://theseusworkshop.com/l/rdeccv?utm_source=github&utm_medium=GitHub%20README)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
-![Platform: Browser + Excel](https://img.shields.io/badge/Platform-Browser%20%2B%20Excel-2251FF)
-![Pricing: Free / Pay What You Want](https://img.shields.io/badge/Pricing-Free%20%2F%20Pay%20What%20You%20Want-16A34A)
-![Updates: Actively Maintained](https://img.shields.io/badge/Updates-Continuously%20Maintained-051C2C)
+![Platform: Browser + Microsoft Excel](https://img.shields.io/badge/Platform-Browser%20%2B%20Excel-2251FF)
+![Tool Type: 60-Month Runway & Unit Economics](https://img.shields.io/badge/Tool-60--Month%20Financial%20Model-051C2C)
 
-**A plug-and-play 5-year (60-month) startup financial model Excel template and interactive unit economics calculator—built for first-time founders, lean SMB operators, and growing teams who need clear, investor-ready numbers without paying for bloated FP&A software.**
+**A complete, unlocked 5-year (60-month) startup financial model Excel template and interactive unit economics calculator—Free / Pay What You Want. Built for first-time founders, lean small business owners, and startup operators who want clear, investor-ready answers on LTV/CAC payback, hiring costs, cash burn, and runway in minutes—without a finance degree or expensive monthly FP&A software.**
 
-Forecast user growth, **LTV/CAC payback**, hiring costs, **monthly cash burn rate**, **cash runway**, and **fundraising targets** in minutes. Test your numbers free in your browser (no signup required), or download the complete, unlocked Microsoft Excel workbook on a **Free / Pay What You Want** basis.
-
-> ### Start Forecasting in Under 5 Minutes
+> ### Try It Now or Download the Full Excel Workbook (Free / Pay What You Want)
 >
-> - 🌐 **[Launch the Free Browser Financial Simulator](https://hyvoid.github.io/startup-financial-model-excel/)** — Plug in your pricing, ad spend, and team size to test cash runway and LTV/CAC scenarios instantly. Zero signup, zero installation.
-> - 📥 **[Get the Full 60-Month Excel Workbook (.xlsx) — Free / Pay What You Want](https://theseusworkshop.com/l/rdeccv?utm_source=github&utm_medium=GitHub%20README)** — Download the complete, unlocked spreadsheet for offline planning, monthly tracking, and investor decks. Full features included, no recurring subscription, and continuously updated.
-> - 👀 **[Preview the Spreadsheet Layout in Google Sheets](https://docs.google.com/spreadsheets/d/1J8vQPdZbmHpbDUisejPXzywPz8RJCImF/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)** — Inspect the tabs, structure, and flow before you download *(see compatibility note below)*.
+> - 🌐 **[Launch the Free Browser Financial Simulator (No Signup)](https://hyvoid.github.io/startup-financial-model-excel/)** — Plug in your pricing, ad spend, and churn to test your cash runway in 60 seconds right in your browser.
+> - 📥 **[Get the Full 60-Month Excel Workbook (.xlsx) — $0 / Pay What You Want](https://theseusworkshop.com/l/rdeccv?utm_source=github&utm_medium=GitHub%20README)** — Download the 100% unlocked, 7-tab Microsoft Excel financial model with lifetime free updates. Type `$0` for full access, or contribute whatever feels fair.
+> - 👀 **[Inspect the Layout in Google Sheets (Preview Only)](https://docs.google.com/spreadsheets/d/1J8vQPdZbmHpbDUisejPXzywPz8RJCImF/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)** — Browse all 7 tabs before downloading *(see Excel compatibility note below)*.
 
 ---
 
-## Why This Tool Is Free (And Why We Refuse to Overcomplicate Excel)
+## Why Most Beginners' Financial Spreadsheets Fail (3 Industry Blind Spots)
 
-Running a young company or small business means making high-stakes decisions—*Can we afford this hire? How much cash do we actually need to raise? Will paid ads make us money or drain our bank account?*—often without a full-time CFO or a finance degree.
+When you are running an early-stage startup or lean small business, you face stressful money decisions every week: *Can I safely hire next quarter? Are my paid ads actually making money? How much cash do I need so the bank account never hits zero?*
 
-Most teams get stuck between two frustrating options:
-1. **Expensive FP&A SaaS tools** costing hundreds of dollars per month for complex features small teams never touch.
-2. **Broken "free" spreadsheets** that are either oversimplified, locked behind paywalls, or full of tangled formulas that break the moment you add a new employee.
+Most founders start by downloading a basic revenue spreadsheet—or guessing on a napkin. Unfortunately, simple spreadsheets treat marketing, pricing, hiring, and bank cash as separate islands. That creates **three classic blind spots** that quietly push growing businesses into a cash crunch.
 
-**Theseus Workshop** builds simple, cost-friendly, ready-to-use Excel decision toolkits for real operators. We offer this full-featured **Startup Financial Model** as a **Free / Pay What You Want** resource—and we actively maintain and update it—because we believe earning your trust starts by helping you solve a real business problem today, in plain Excel, with zero software bloat.
+Understanding these three rules is the difference between a hopeful pitch slide and a survivable financial plan:
 
----
+### Blind Spot 1: The "100,000 Users" Illusion (Traffic Is Not Revenue)
+* **The Beginner Instinct:** *"If we double our ad budget and reach 100,000 Monthly Active Users (MAU), revenue will take care of itself."*
+* **The Industry Reality:** Traffic costs real cash upfront (ad spend + server/support costs), while revenue only comes from the small slice of users who actually convert and stay. Look at what happens to the exact same **100,000 MAU** base at a €19 monthly price (ARPU) when conversion shifts by just 2%:
 
-## The Industry Logic: 3 Financial Blind Spots That Catch First-Time Founders
+| Metric | Lower Conversion Scenario (2.5%) | Target Conversion Scenario (4.5%) |
+| :--- | :--- | :--- |
+| **Monthly Active Users (MAU)** | 100,000 | 100,000 |
+| **Paying Customers** | 2,500 | 4,500 |
+| **Monthly Recurring Revenue (MRR)** | €47,500 | €85,500 |
 
-Before you touch any template, it helps to understand **why most DIY startup spreadsheets fail in the real world**.
-
-Many early-stage plans look great on a slide deck—"We'll reach 100,000 users and turn profitable in Year 3!"—yet still run out of cash. That happens because beginners usually model **growth, pricing, hiring, and bank cash in separate buckets**. In reality, every operational choice triggers a chain reaction across your cash balance.
-
-Here are the three classic blind spots this workbook is built to expose automatically:
-
-### Blind Spot 1: Treating "More Users" as Proof of a Healthy Business (The 100k MAU Trap)
-**The common mistake:** Cranking up the ad budget to hit a milestone like 100,000 Monthly Active Users (MAU), assuming revenue will automatically follow.
-
-**The real-world law:** Users do not pay payroll—*converted, retained, gross-margin-positive customers* do. Look at how sensitive the exact same 100,000-user milestone is to a small shift in paid conversion (assuming €19 monthly ARPU):
-
-| Metric | Scenario A (2.5% Paid Conversion) | Scenario B (4.5% Paid Conversion) |
-| :--- | :---: | :---: |
-| Monthly Active Users (MAU) | 100,000 | 100,000 |
-| Paying Customers | 2,500 | 4,500 |
-| **Monthly Recurring Revenue (MRR)** | **€47,500** | **€85,500** |
-
-Same traffic, same ad spend, **nearly half the revenue**. Meanwhile, server hosting, customer support, and ad bills still come due every month. If paid conversion dips by even 1.5% or monthly churn creeps up, aggressive marketing accelerates bankruptcy instead of growth.
+* **How This Workbook Protects You:** Instead of letting you type a wishful revenue number, this model links your monthly ad spend, Paid CAC, organic growth, conversion rate, and monthly churn directly to your gross profit—so you see immediately whether scaling ads builds profit or accelerates cash burn.
 
 ### Blind Spot 2: Mistaking a Great `LTV:CAC` Ratio for Cash in the Bank
-**The common mistake:** Seeing an `LTV:CAC` ratio above the classic `3.0x` benchmark and assuming it is safe to scale ad spend immediately.
+* **The Beginner Instinct:** *"Our Customer Lifetime Value (LTV) is more than 3x our Customer Acquisition Cost (CAC), so we should scale ads aggressively right now."*
+* **The Industry Reality:** `LTV` is money you *hope* to collect slowly over 12 to 25 months. Ad spend and payroll leave your bank account **today**. A business can look wildly profitable on paper and still run out of cash next month if it takes too long to earn back its acquisition cost (**CAC Payback Period**).
+  * *Quick Math Check:* At €29 monthly ARPU, 18% direct service costs (COGS), and 4% monthly churn, each customer generates €23.78/month in gross profit over an estimated lifetime of $1 / 4\% = 25$ months—an impressive LTV of $29 \times (1 - 18\%) / 4\% = 594.50$ euros. Against a €12 Paid CAC, that looks like a massive $49.5\text{x}$ ratio—yet if fixed salaries and marketing budgets outpace early monthly collections, your bank balance can still hit zero.
+* **How This Workbook Protects You:** It never shows `LTV:CAC` in isolation. It always pairs unit economics with **CAC Payback Months**, monthly net cash burn, and your actual ending bank balance.
 
-**The real-world law:** `LTV` (Customer Lifetime Value) measures profit you *hope* to collect over the next 12 to 25 months. `CAC` (Customer Acquisition Cost) is cash that leaves your bank account **today**.
+### Blind Spot 3: Planning for "Break-Even Profit" Instead of the "Cash Trough"
+* **The Beginner Instinct:** *"We will hit monthly profit in Month 14, so we only need enough cash to cover our operating losses until then—plus base salaries."*
+* **The Industry Reality:** Two hidden traps live here:
+  1. **Paper profit (EBITDA) does not pay bills—bank cash does.** You need enough capital to survive the **deepest point of your bank balance (the Cash Trough)** *plus* a safety buffer (typically 3+ months of expenses).
+  2. **Hidden Payroll Taxes:** Many generic US templates completely ignore mandatory **Employer Social Contributions & Payroll Taxes**—which routinely add **15% to 30%+** on top of every base salary across Europe and represent a major cost globally.
+* **How This Workbook Protects You:** It includes a dedicated **Employer Contribution Rate** setting that automatically calculates your *fully burdened* hiring cost, separates P&L profit from bank liquidity, and pinpoints the exact month and dollar/euro amount of your **minimum cash trough**.
 
-For example, with €29 monthly ARPU, 18% direct service costs (COGS), and 4% monthly churn:
-- Monthly gross profit per paying user: $€29 \times (1 - 0.18) = €23.78$
-- Estimated average customer lifetime: $1 / 0.04 = 25\text{ months}$
-- Simplified LTV: $€23.78 \times 25 = €594.50$
-
-Even if your paid CAC is €12 (an eye-popping `49.5x` LTV:CAC ratio on paper), your business can **still run out of cash** if you spend heavily upfront on ads and salaries before those monthly subscriptions accumulate enough cash to cover fixed bills. That is why this model always pairs `LTV:CAC` with **CAC Payback Period (months)** and your **monthly bank balance**.
-
-### Blind Spot 3: Planning Your Budget Around "Break-Even Profit" Instead of the "Cash Trough"
-**The common mistake:** Adding up your expected losses until monthly profit (EBITDA) turns positive, and assuming that is how much funding or savings you need.
-
-**The real-world law:** First, **profit on paper is not cash in the bank**—timing gaps, upfront expenses, and safety buffers matter. Second, founders routinely underestimate **true hiring costs**. Base salary is never your actual cost; once you add mandatory employer payroll taxes and social contributions (often 15%–30%+ in Europe and significant in the US/UK), a modest hiring plan can cut months off your runway.
-
-| What Beginners Usually Ask | What This Model Answers Instead |
-| :--- | :--- |
-| *"How big can our Year 5 revenue look?"* | *"How deep is our lowest cash dip (the **cash trough**), and what exact month does it hit?"* |
-| *"How much money until we're profitable?"* | *"How much cash do we need to never breach our safety buffer—even if growth is slower than planned?"* |
-| *"What is our team's base salary?"* | *"What is our **fully burdened** payroll cost every month after employer taxes and start dates?"* |
+> **The Bottom Line:** You do not need an MBA or a $300/month FP&A subscription to run your business like a pro. This workbook turns proven institutional finance logic into a clean, plug-and-play Excel file where changing one assumption automatically updates your entire 5-year forecast.
 
 ---
 
-## How This Model Connects the Dots (No Finance Degree Required)
+## Real Business Questions This Workbook Answers
 
-Instead of forcing you to stitch together disconnected marketing, payroll, and P&L sheets, this workbook links your everyday business inputs directly to your 60-month bank balance:
+Instead of stitching together broken templates, this 7-tab connected Excel engine maps everyday operator questions to clear, auditable metrics:
 
-| Everyday Business Question | Built-In Modeling Mechanism | Clear Numbers You Get Instantly |
+| Everyday Operator / Founder Question | How the Model Connects the Dots | Key Decision Metrics You Get |
 | :--- | :--- | :--- |
-| **"How fast will we actually grow?"** | Connects monthly ad budgets, paid CAC, organic word-of-mouth lift, and monthly churn into one flow. | Monthly Active Users (MAU), paid vs. organic split, 100k / 500k / 1M milestone dates |
-| **"Will our pricing actually cover costs?"** | Turns active users into paying customers using conversion rates, ARPU, and direct hosting/COGS percentages. | MRR, Annual Run Rate (ARR), Gross Profit & Gross Margin (%) |
-| **"Are our ads making money or burning cash?"** | Checks gross-margin-adjusted lifetime value against acquisition spend and recovery speed. | Blended CAC, Customer LTV, `LTV:CAC` ratio, CAC Payback (months) |
-| **"Can we afford to hire next quarter?"** | Maps each role's start month, base salary, and **employer payroll tax rate** directly into monthly burn. | Headcount ramp, fully burdened payroll, fixed vs. variable OpEx |
-| **"When do we run out of money?"** | Separates operating profit (EBITDA) from actual monthly cash flow and safety buffers. | Break-even month, monthly net burn, **minimum cash trough**, cash runway (months) |
-| **"How much should we raise & at what dilution?"** | Sizes funding rounds against your real cash deficit across 3 scenarios instead of guesswork. | Exact funding gap, recommended capital buffer, equity dilution (%), exit MOIC & IRR |
-
-### Static Pitch-Deck Spreadsheets vs. This Connected Decision Engine
-
-| Planning Dimension | Typical Static Template | Connected Startup Financial Engine (This Tool) |
-| :--- | :--- | :--- |
-| **User Growth** | Typed in manually or inflated by a flat monthly percentage. | Driven dynamically by actual marketing spend, CAC, organic lift, and churn. |
-| **Unit Economics** | Calculated as an isolated ratio disconnected from bank cash. | Evaluated alongside CAC payback speed, monthly burn, and cash buffers. |
-| **Hiring & Payroll** | Flat lump-sum guesses that often forget employer taxes. | Role-by-role start dates, base salaries, and configurable employer contribution rates. |
-| **Fundraising Ask** | Picked by gut feel (e.g., *"Let's raise 2M"*). | Justified by your exact 60-month **cash trough** plus your safety buffer. |
-| **What-If Testing** | Hours of manual edits every time an investor asks *"What if churn doubles?"* | One-click **`Conservative` / `Base` / `Optimistic`** scenario toggle. |
+| **"Are my ads actually bringing profitable users?"** | Connects monthly paid ad budgets and Paid CAC directly to organic word-of-mouth growth and monthly churn. | Monthly Active Users (MAU), paid vs. organic split, 100k / 500k / 1M milestone dates |
+| **"What happens if conversion or pricing shifts?"** | Translates active users into paying customers using adjustable conversion rates, ARPU, and direct hosting/COGS %. | Monthly Recurring Revenue (MRR), Annual Run Rate (ARR), Gross Profit & Gross Margin % |
+| **"How fast do I earn back my marketing spend?"** | Evaluates margin-adjusted customer value alongside real monthly cash outflows. | Blended CAC, Customer LTV, `LTV:CAC` ratio, **CAC Payback Period (months)** |
+| **"Can we really afford to hire two more people?"** | Maps every planned hire by role, department, start month, base salary, and **statutory employer payroll taxes**. | Fully burdened headcount cost, employer contribution %, fixed vs. variable OpEx |
+| **"When will we break even—and when is cash tightest?"** | Separates accounting profit from bank liquidity across all 60 months. | Monthly EBITDA, operating break-even month, net cash burn, **minimum cash trough**, runway |
+| **"How much funding do we need—and what if things go wrong?"** | Stress-tests Conservative, Base, and Optimistic cases to size capital needs and equity dilution honestly. | Total funding gap, recommended safety buffer, equity dilution %, exit multiple (MOIC & IRR) |
 
 ---
 
-## Quick-Start Guide: Build Your 5-Year Forecast in 4 Simple Steps
+## DIY Spreadsheets vs. Expensive SaaS vs. This Excel Engine
 
-The workbook separates **your inputs** from **the calculation engine**, so you can update assumptions safely without worrying about breaking formulas.
+| Dimension | Generic Free Spreadsheets | Bloated Cloud FP&A Software | Theseus Workshop Excel Engine (This Tool) |
+| :--- | :--- | :--- | :--- |
+| **Setup & Learning Curve** | Hours of fixing broken formulas and guessing what goes where. | Weeks of onboarding, consultants, and rigid templates. | **Plug-and-play in 5 minutes** inside familiar Microsoft Excel. |
+| **Connected Logic** | Disconnected tabs; typing revenue ignores ad spend and payroll. | Connected, but locked inside a "black box" you cannot easily audit. | **100% transparent, 1-way formula flow** across 7 clean tabs (zero circular references). |
+| **Hidden Payroll & Cash Trough** | Usually omits employer payroll taxes and tracks paper profit only. | Available on higher enterprise tiers. | **Built-in Employer Contribution Rate** and automatic **Minimum Cash Trough** detection. |
+| **Scenario Stress-Testing** | Requires duplicating files and manually editing dozens of cells. | Supported, often paywalled on pro plans. | **1-Click Scenario Toggle** (`Conservative` / `Base` / `Optimistic`). |
+| **Cost** | Free (until a bad decision costs you thousands). | $100–$500+ every single month forever. | **Free / Pay What You Want ($0+)**—100% unlocked, lifetime updates, zero subscriptions. |
 
-### Step 1: Set Your Business Baseline (`01_Assumptions`)
-Enter your core business rules in one central tab:
-- **Setup:** Start date, currency symbol (`USD`, `EUR`, `GBP`, etc.), corporate tax rate, and your preferred safety buffer (e.g., 3 months of cash).
-- **Growth & Pricing:** Paid CAC, organic growth factor, monthly churn, paid conversion rate, ARPU, and direct COGS %.
-- **Payroll & Scenarios:** Employer social contribution rate, active scenario toggle (`Conservative`, `Base`, `Optimistic`), and target exit valuation multiple.
+---
 
-### Step 2: Plug In Your Operating Plan (`02_Growth_Acquisition` & `04_Team_Opex`)
-Fill in the clean input rows for your 60-month roadmap:
-- Monthly paid marketing budget
-- Planned hires (role, department, start month, and base salary)
-- Recurring operating expenses (software, legal, office, G&A, R&D)
-- Planned equity rounds (Seed, Series A, or bridge funding timing and amounts)
+## 5-Minute Quick-Start Guide: Build Your Forecast Today
 
-### Step 3: Read Your Automated Dashboard (`05_Monthly_Financials` & `07_Executive_Dashboard`)
-Review your auto-calculated 5-year results immediately:
-- Check whether your `LTV:CAC` stays healthy and whether `CAC Payback` fits your cash cycle.
-- Pinpoint your **operating break-even month** and your **minimum cash trough** (the true cash needed to survive and scale).
+You do not need to touch a single formula to get a complete 60-month plan. Just follow four simple steps:
 
-### Step 4: Stress-Test Before You Commit (`06_Scenarios_Funding`)
-Switch between **Conservative, Base, and Optimistic** cases to see how slower sales, higher ad costs, or earlier hiring affect your runway and investor ownership—so you walk into partner meetings or investor pitches with total confidence.
+### Step 1: Set Your Baseline (`01_Assumptions`)
+All editable drivers live on one clean control panel (strictly separated from automated calculation cells so you never accidentally break a formula):
+- **Basics:** Start date (1st of the month), currency label (`USD`, `EUR`, `GBP`, etc.), corporate tax rate, and desired safety cash buffer (e.g., 3 months).
+- **Growth & Pricing:** Paid CAC, organic K-factor/lift, monthly churn %, paid conversion %, monthly ARPU, and direct COGS %.
+- **Local Hiring Reality:** Your country's **Employer Contribution Rate** (e.g., 25% for many European teams) and target exit valuation multiple.
 
-> ### Ready to Run Your Own Numbers?
-> 1. **Test drive online (60 seconds):** Open the **[Free Web-Based Financial Simulator](https://hyvoid.github.io/startup-financial-model-excel/)** right in your browser.
-> 2. **Download the full Excel workbook:** Grab the complete, unlocked **[60-Month Startup Financial Model (.xlsx) — Free / Pay What You Want](https://theseusworkshop.com/l/rdeccv?utm_source=github&utm_medium=GitHub%20README)** to save locally, customize line items, track actuals vs. budget, and share with co-founders or investors.
+### Step 2: Enter Your Operating & Hiring Plan (`02_Growth_Acquisition` & `04_Team_Opex`)
+- **Marketing Spend:** Enter your planned monthly ad budget across the 60-month timeline.
+- **Hiring Roadmap:** List each role, department (`R&D`, `S&M`, `G&A`), start month (`1` to `60`), and base salary—the workbook automatically adds employer taxes.
+- **Fixed Overhead & Funding:** Enter recurring monthly expenses (software, rent, legal) and any planned Seed / Series A or owner capital injections.
 
-> **Google Sheets Preview Note:** Want to inspect the layout before downloading? View the **[Google Sheets Preview](https://docs.google.com/spreadsheets/d/1J8vQPdZbmHpbDUisejPXzywPz8RJCImF/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**. Because this workbook uses modern Microsoft Excel dynamic-array formulas, Google Sheets' online preview may occasionally display `#NAME?` warnings. These are preview-only compatibility differences—download and open the `.xlsx` file in Microsoft Excel (Microsoft 365 / Excel 2021+) for full, error-free functionality.
+### Step 3: Review Your True Runway (`03_Revenue_UnitEconomics`, `05_Monthly_Financials` & `07_Executive_Dashboard`)
+Instantly see:
+- Your monthly path from raw users $\rightarrow$ paying customers $\rightarrow$ Gross Profit $\rightarrow$ EBITDA $\rightarrow$ **Ending Bank Balance**.
+- Whether your `LTV:CAC` clears the healthy $3.0\text{x}$ benchmark *and* whether your **CAC Payback** fits your cash runway.
+- Your exact **minimum cash trough** so you know the real funding gap before you run low.
+
+### Step 4: 1-Click Downside Stress-Test (`06_Scenarios_Funding`)
+Flip the **Active Scenario** toggle (`1` = Conservative, `2` = Base, `3` = Optimistic) to see immediately how higher churn, lower conversion, or slower growth impacts your cash runway, required funding round, equity dilution, and investor returns.
+
+<details>
+<summary><strong>Walkthrough Example: How Real Numbers Flow Through the Model</strong></summary>
+
+Here is a quick illustration using the workbook's built-in Base Case sample assumptions (for demonstration purposes):
+
+* **Sample Inputs:** Paid CAC = €12.00 | Monthly Churn = 4.0% | Organic K-Factor = 15.0% | Paid Conversion = 4.5% | Monthly ARPU = €29.00 | COGS = 18.0% | Employer Contribution Rate = 25.0% | Minimum Cash Buffer = 3 months.
+* **1. Growth $\rightarrow$ Revenue:** When ending MAU reaches **100,000**, a 4.5% conversion rate generates **4,500 paying customers**, or **€130,500 in Monthly Recurring Revenue (MRR)** run-rate.
+* **2. Unit Economics Check:** After 18% COGS, monthly gross profit per paying user is **€23.78**. At 4% monthly churn, implied customer lifetime is $1 / 4\% = 25$ months, yielding an estimated LTV of **€594.50** and an LTV/Paid CAC ratio of **$49.5\text{x}$**—a strong signal that still needs to be stress-tested against churn spikes and real cash timing.
+* **3. Hiring & Overhead Reality:** `04_Team_Opex` adds base salaries plus the 25% employer contribution rate and fixed OpEx. Even with healthy unit economics, hiring too early can push monthly EBITDA negative.
+* **4. Cash & Funding Decision:** `05_Monthly_Financials` and `06_Scenarios_Funding` combine operating cash flow with your 3-month safety buffer to show the exact cash deficit you need to finance—turning guesswork into a defensible funding number.
+
+</details>
+
+> 🚀 **Ready to map out your next 5 years in minutes?**
+> 1. Test your numbers right now in the **[Free Interactive Web Simulator](https://hyvoid.github.io/startup-financial-model-excel/)**
+> 2. Download the full, unlocked **[60-Month Excel Workbook (.xlsx) — Free / Pay What You Want](https://theseusworkshop.com/l/rdeccv?utm_source=github&utm_medium=GitHub%20README)**
 
 ---
 
 ## Who This Toolkit Is Built For
 
-- **First-Time Startup Founders & Bootstrappers:** Get clarity on cash runway, pricing, and hiring in an afternoon—without hiring an expensive consultant or staring at a blank spreadsheet.
-- **Small Business & Digital Product Operators:** Test subscription pricing, freemium conversion rates, and ad budgets *before* putting real cash on the line.
-- **European & Cross-Border Startup Teams:** Accurately model mandatory employer social security and payroll taxes (common across Germany, France, the UK, the Netherlands, and the Nordics) using the built-in **Employer Contribution Rate** and multi-currency display support.
-- **Fractional CFOs, Advisors & Accelerators:** Use a clean, modular, transparent 60-month workbook to standardize client reviews and stress-test founder assumptions quickly.
-- **VC Analysts, Angels & Business Students:** Audit pitch-deck claims in the browser simulator or study a clean one-way financial model architecture with zero hidden black boxes.
+This dual-format (Browser + Excel) financial toolkit is designed first and foremost for practical operators who want immediate clarity—without sacrificing the rigor investors expect:
+
+- **First-Time Founders & Bootstrappers:** Walk into co-founder discussions, bank meetings, or angel pitches knowing your exact break-even month, hiring capacity, and cash runway—without staring at a blank spreadsheet.
+- **Lean Small Business & Digital Product Owners:** Stress-test subscription pricing, ad budgets, and staffing plans *before* spending real cash.
+- **European & Cross-Border Startup Teams:** Stop fixing US-centric templates that ignore mandatory employer social contributions. Model local payroll taxes (`Employer Contribution Rate`) and switch display currencies (`EUR`, `USD`, `GBP`, etc.) in seconds.
+- **Fractional CFOs, Advisors & Startup Mentors:** Use a clean, auditable 60-month Excel template for fast client diagnostics, due diligence checks, and board scenario planning.
+- **VC Analysts, Accelerators & Business Students:** Rapidly stress-test pitch deck assumptions in the browser simulator or study a clean, zero-circular-reference dynamic Excel architecture.
 
 ---
 
-## Inside the Workbook & Technical Reference
+## Why Is This Complete Workbook Free (Pay What You Want)?
 
-Want to see how the sheets connect under the hood? Expand the sections below to inspect the architecture, a worked numerical walkthrough, and the built-in input guardrails.
+At **[Theseus Workshop](https://theseusworkshop.com/?utm_source=github&utm_medium=GitHub%20README)**, our mission is simple: **turn institutional-grade industry knowledge into practical, affordable, plug-and-play Excel decision tools that everyday small and mid-sized businesses can use immediately.**
+
+We know that most SMB operators do not want—and should not have to pay for—bloated, complicated SaaS platforms just to control their cash flow, job costs, or margins.
+
+We offer this **complete, 100% unlocked** Startup Financial Model on a **Free / Pay What You Want** basis—and continue maintaining and improving it—for one straightforward reason: **we want to earn your trust by solving a real problem for you first.**
+
+- **Enter `$0`** on the download page to get the exact same full-featured Excel workbook completely free—no locked tabs, no hidden paywalls, no recurring fees.
+- **Or name a fair price** if this tool saves you a weekend of spreadsheet headaches or helps you make a smarter business decision. Your support directly funds ongoing updates and more free community tools.
+
+---
+
+## Spreadsheet Preview & Compatibility Notes
+
+Want to inspect the tabs before downloading? **[Preview the Workbook in Google Sheets](https://docs.google.com/spreadsheets/d/1J8vQPdZbmHpbDUisejPXzywPz8RJCImF/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
+
+> **Important Compatibility Note (Please Read):**
+> - **Use Desktop Microsoft Excel (Microsoft 365 or Excel 2021+):** To keep formulas clean, fast, and hard to break, this workbook uses modern Excel dynamic-array functions (`SEQUENCE`, `SCAN`, `LET`, `LAMBDA`, `BYCOL`). Older versions (Excel 2016/2019), Apple Numbers, or LibreOffice may not evaluate all formulas properly.
+> - **About `#NAME?` Warnings in Google Sheets:** Viewing the preview link in Google Sheets (or uploading the `.xlsx` file to Google Drive) may show occasional `#NAME?` errors on modern Excel dynamic formulas. This is a normal Excel-to-Google limitation—simply **download and open the `.xlsx` file directly in Microsoft Excel** for full, error-free functionality.
+
+---
+
+## Questions, Feedback & Ongoing Updates
+
+Even though this workbook is Free / Pay What You Want, we actively maintain and improve it based on real user feedback:
+
+- **Ask a Modeling Question:** [Ask about growth assumptions, LTV/CAC, hiring costs, cash burn, or fundraising scenarios](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Suggest an Improvement:** [Request new scenarios, KPIs, or reporting views](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Report a Bug:** [Open a technical issue](https://github.com/HyVoid/startup-financial-model-excel/issues/new?template=bug-report.yml)
+- **Follow Release Notes:** [View ongoing product updates & improvements](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+
+*Privacy Tip: When asking questions or reporting an issue, please mention the worksheet name and month using sample/anonymized numbers. Never post real bank statements, payroll records, cap tables, or confidential financials publicly.*
+
+---
+
+## Technical Architecture & Validation Details
+
+*(For finance leads, analysts, and curious builders who want to inspect how the workbook is engineered under the hood.)*
 
 <details>
-<summary><strong>1. Workbook Architecture & Sheet Dependency Flow</strong></summary>
+<summary><strong>7-Tab Workbook Architecture & Dependency Flow</strong></summary>
 
-The workbook uses a clean **one-way dependency chain** (no circular references). Global assumptions sit in Tab 1, operational schedules calculate month-by-month drivers in Tabs 2–4, and financial statements and executive summaries consolidate automatically in Tabs 5–7.
+The workbook follows a strict **one-way dependency chain** (zero circular references): central assumptions feed operating schedules, which consolidate cleanly into financial statements, funding math, and the executive dashboard.
 
-| Sheet | Role | Key Outputs |
+| Tab | Role | Key Outputs |
 | :--- | :--- | :--- |
-| `01_Assumptions` | Central control panel & scenario matrix | Currency, start date, tax rate, active scenario, unit & cost drivers |
-| `02_Growth_Acquisition` | Monthly user acquisition & retention | Paid/organic new users, churn, ending MAU, growth milestones, ad spend |
-| `03_Revenue_UnitEconomics` | Monetization & customer health | Paying users, MRR, ARR run-rate, gross profit, CAC, LTV, payback months |
-| `04_Team_Opex` | Hiring roadmap & operating overhead | Headcount, base salaries, employer payroll taxes, departmental OpEx |
-| `05_Monthly_Financials` | Integrated P&L & cash-flow engine | EBITDA, net income, cash flow, ending bank balance, runway, funding gap |
-| `06_Scenarios_Funding` | Capital planning & investor returns | 3-scenario comparisons, round sizing, dilution (%), exit MOIC & IRR |
-| `07_Executive_Dashboard` | One-page summary for founders & investors | Annual rollups, growth KPIs, milestone dates, liquidity health |
+| `01_Assumptions` | Central control panel & scenario matrix | Currency label, start date, tax rate, active scenario, unit & cost drivers |
+| `02_Growth_Acquisition` | Monthly user acquisition & retention | Paid & organic additions, churn, ending MAU, milestone dates, ad spend |
+| `03_Revenue_UnitEconomics` | Monetization & unit economics engine | Paying users, MRR, ARR run-rate, gross profit, CAC, LTV, payback months |
+| `04_Team_Opex` | Role-by-role hiring & overhead schedule | Headcount, base salaries, employer payroll contributions, departmental OpEx |
+| `05_Monthly_Financials` | Consolidated 60-month P&L & cash engine | EBITDA, net income, monthly cash burn, ending cash balance, runway, funding gap |
+| `06_Scenarios_Funding` | Capital sizing, dilution & exit modeling | Scenario comparisons, funding ask, equity dilution %, MOIC & IRR |
+| `07_Executive_Dashboard` | Investor & partner summary view | Annual rollups, growth KPIs, milestone dates, liquidity health indicators |
 
 ```text
 01_Assumptions
@@ -182,114 +208,94 @@ The workbook uses a clean **one-way dependency chain** (no circular references).
           06_Scenarios_Funding   07_Executive_Dashboard
 ```
 
-**Time-Axis & Excel Engine Convention:**
+**Layout & Formula Conventions:**
 - `02_Growth_Acquisition`, `03_Revenue_UnitEconomics`, and `05_Monthly_Financials` map 60 monthly periods across columns `C:BK`.
-- `04_Team_Opex` reserves columns `A:D` for team roster inputs and projects 60 months across columns `E:BL`.
-- Built with modern Excel dynamic-array functions (`SEQUENCE`, `SCAN`, `LET`, `LAMBDA`, `BYCOL`) for clean, low-maintenance formulas in Microsoft 365 / Excel 2021+.
+- `04_Team_Opex` reserves columns `A:D` for the hiring roster and maps the 60-month forecast across `E:BL`.
+- Built with modern Excel dynamic-array functions (`SEQUENCE`, `SCAN`, `LET`, `LAMBDA`, `BYCOL`) for clean spill-range calculations.
 
 </details>
 
 <details>
-<summary><strong>2. Worked Example: How a Single Set of Inputs Flows Into a Funding Decision</strong></summary>
+<summary><strong>Input Guardrails & Built-In Validation Checks</strong></summary>
 
-Using the workbook's sample Base Case inputs to illustrate the decision flow:
+To keep your forecast reliable and prevent accidental modeling mistakes, follow these standard input rules:
 
-| Input Assumption | Sample Base Case |
-| :--- | :---: |
-| Monthly Paid CAC | €12.00 |
-| Monthly User Churn | 4.0% |
-| Organic K-Factor (viral lift) | 15.0% |
-| Paid Conversion Rate | 4.5% |
-| Monthly ARPU | €29.00 |
-| Direct COGS Rate | 18.0% |
-| Employer Contribution Rate | 25.0% |
-| Minimum Cash Safety Buffer | 3 months |
-
-1. **Growth to Revenue:** At 100,000 ending MAU and 4.5% paid conversion, you have $4,500$ paying customers. At €29 ARPU, monthly recurring revenue reaches $€130,500$.
-2. **Unit Economics Check:** With 18% COGS, monthly gross profit per paying customer is $€29 \times 0.82 = €23.78$. At 4% monthly churn, implied average lifetime is $1 / 0.04 = 25\text{ months}$, giving a simplified LTV of $€23.78 \times 25 = €594.50$ (a `49.5x` LTV / Paid CAC ratio—which prompts you to verify whether your real-world CAC and churn assumptions are realistic!).
-3. **Team & Overhead Reality Check:** `04_Team_Opex` deducts salaries, the 25% employer contribution tax, fixed overhead, and ad spend from your gross profit. Even strong unit economics produce negative EBITDA if hiring outpaces revenue.
-4. **Funding Decision:** `05_Monthly_Financials` and `06_Scenarios_Funding` locate your deepest cumulative cash deficit and add your 3-month safety buffer—giving you a defensible fundraising target grounded in survival math rather than guesswork.
-
-</details>
-
-<details>
-<summary><strong>3. Built-In Input Guardrails & Best Practices</strong></summary>
-
-To prevent common spreadsheet errors (like division-by-zero or misaligned dates), keep inputs within these structured ranges:
-
-| Input Area | Recommended Guardrail | Why It Matters |
+| Input Area | Recommended Input Rule | Why It Matters |
 | :--- | :--- | :--- |
-| **Model Start Date** | Use the 1st day of a month (e.g., `2026-01-01`). | Keeps all 60 monthly column headers perfectly aligned across tabs. |
-| **Currency Symbol** | Display symbol only (no auto FX conversion). | Changing `EUR` to `USD` updates labels; keep all numeric inputs in one consistent currency. |
-| **Active Scenario** | Integer `1` (Conservative), `2` (Base), or `3` (Optimistic). | Cleanly drives scenario lookups across downstream tabs. |
-| **Paid CAC & Churn** | Positive values ($> 0\%$) when active. | Prevents division-by-zero errors in user acquisition and LTV calculations. |
-| **Percentages (Tax, COGS, Conversion)** | Between `0%` and `100%`. | Ensures valid gross margin and post-tax cash calculations. |
-| **Hiring Month & Department** | Month integer `1`–`60`; department `R&D`, `S&M`, or `G&A`. | Ensures every planned hire flows automatically into departmental OpEx rollups. |
-| **Dynamic Array Spill Ranges** | Keep formula output areas clear of manual notes. | Avoids Excel `#SPILL!` errors. |
-| **Use-of-Funds Allocation** | Sum percentages to `100%`. | Ensures your fundraising plan reconciles cleanly for investor slides. |
+| **Currency Symbol** | Any nonblank display label (`USD`, `EUR`, `GBP`, etc.) | Updates formatting only—does not run FX conversion; keep all numbers in one currency. |
+| **Model Start Date** | Valid date on the 1st of a month (e.g., `2026-01-01`) | Keeps all 60 monthly period headers aligned across tabs. |
+| **Active Scenario** | Integer `1` (Conservative), `2` (Base), or `3` (Optimistic) | Drives the scenario multiplier matrix cleanly. |
+| **Rates & Percentages** | Tax, conversion, churn, and COGS between `0%` and `100%` (churn $> 0\%$ for LTV) | Prevents division-by-zero errors and distorted lifetime value outputs. |
+| **Paid CAC & Marketing** | Positive Paid CAC whenever monthly ad budget $> 0$ | Prevents invalid acquisition volume calculations. |
+| **Hiring Schedule** | Start month between `1` and `60`; Department = `R&D`, `S&M`, or `G&A` | Ensures every planned role flows into the right departmental OpEx total. |
+| **Dynamic Spill Ranges** | Keep formula output areas clear of stray manual notes | Prevents `#SPILL!` warnings so dynamic arrays recalculate automatically. |
+| **Use of Funds** | Ensure round allocation percentages sum to `100%` | Keeps fundraising summaries clean and reconciled for investors. |
+
+</details>
+
+<details>
+<summary><strong>Core Modeling Methodology</strong></summary>
+
+This workbook uses **driver-based financial modeling**: a compact set of commercial assumptions controls how your operating plan evolves across 60 months so you can test decisions before committing cash.
+
+- **Connected Growth-to-Margin Flow:** Active users move dynamically based on paid acquisition, organic lift, and churn, translating directly into paying customers and gross margin.
+- **Unit Economics Paired with Liquidity:** Customer acquisition efficiency (`LTV:CAC` and payback duration) is evaluated alongside monthly cash burn so paper margins never hide working capital risk.
+- **Fully Burdened Operating Plans:** Hiring timelines, statutory employer contributions, and fixed OpEx scale transparently alongside top-line growth.
+- **Liquidity-First Fundraising:** Capital requirements are anchored to the projected cash trough plus a safety buffer—not a single annual EBITDA target.
+
+*Note: Any financial forecast is only as strong as its assumptions. Update the workbook regularly with your real conversion, churn, payroll, and bank figures as your business grows.*
 
 </details>
 
 ---
 
-## Community Support, Feedback & Continuous Updates
+## Explore More Plug-and-Play Excel Toolkits by Theseus Workshop
 
-Even though this workbook is **Free / Pay What You Want**, we treat it as a living product. Real-world feedback from founders and small-business operators directly guides our ongoing updates and clarity improvements:
+Looking for simple, cost-friendly Excel tools for other business decisions—without paying for bloated enterprise software? Explore the full **[Theseus Workshop Catalog](https://theseusworkshop.com/?utm_source=github&utm_medium=GitHub%20README)** or browse our open decision toolkits by scenario:
 
-- **Questions & workflow fit:** [Ask about growth assumptions, LTV/CAC, payroll taxes, cash burn, or fundraising scenarios](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
-- **Feature ideas & improvements:** [Suggest new planning drivers, sensitivity checks, or dashboard views](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Report a bug or formula issue:** [Open an issue report](https://github.com/HyVoid/startup-financial-model-excel/issues/new?template=bug-report.yml)
-- **Changelog & releases:** [Follow ongoing product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+### Cash Flow, Financial Planning & Capital Management
+- **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — *Why is cash always tight?* Forecast future liquidity under changing operational and financial assumptions.
+- **[3-statement-financial-model-excel](https://github.com/HyVoid/3-statement-financial-model-excel)** — *What will our full financials look like across scenarios?* Link P&L, Balance Sheet, working capital, and debt in one integrated model.
+- **[saas-finance-mrr-burn-rate-excel](https://github.com/HyVoid/saas-finance-mrr-burn-rate-excel)** — *Can we cover this week's hiring, ads, and vendor bills?* Track weekly cash burn pacing, MRR/ARR waterfalls, and payroll variance before month-end close.
+- **[Personal-Business-Dual-Track-Budget-Manager](https://github.com/HyVoid/Personal-Business-Dual-Track-Budget-Manager)** — *Where are personal and business funds getting mixed?* Separate personal and business cash flows into clean, independent budget tracks.
+- **[RTL_Loan_Sizer_Pricer](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer)** — *What financing structure actually works under risk?* Compare lending scenarios using risk-adjusted borrower and collateral assumptions.
+- **[investment-pool-nav-excel-template](https://github.com/HyVoid/investment-pool-nav-excel-template)** — *What is each partner owed today?* Track shared investment pool ownership continuously using NAV-based unit accounting.
+- **[family-loan-tracker-excel](https://github.com/HyVoid/family-loan-tracker-excel)** — *What is the exact balance owed after years of transfers?* Reconcile long-term fund transfers and accrued interest cleanly.
 
-*(When asking for help, please mention the worksheet name and forecast month using sample numbers—never share confidential cap tables, real bank statements, payroll records, or private customer data.)*
+### Construction, Contracting & Real Estate
+- **[construction-job-costing-excel-template](https://github.com/HyVoid/construction-job-costing-excel-template)** — *Which contractor jobs actually make money?* Connect lead estimates, job execution, and actual costs in one contractor profitability system.
+- **[uk-residential-costing-software](https://github.com/HyVoid/uk-residential-costing-software)** — *Will this build hit target margin if trade rates shift?* Separate physical quantities from volatile trade rates, waste factors, and preliminaries for accurate tender quotations.
+- **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** — *What is the maximum land price that still makes this project bankable?* Screen land comps, estimate build costs, and test profit-on-cost thresholds.
+- **[Multifamily-Value-Add-Acquisition-Model](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model)** — *Does this acquisition create real equity after renovation?* Evaluate multifamily returns across renovation financing and operating scenarios.
+- **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — *What is a property truly worth?* Compare property values across multiple valuation methods with tax and CapEx modeling.
 
----
+### Supply Chain, Logistics & Cross-Border Trade
+- **[freight-forwarder-job-costing-excel](https://github.com/HyVoid/freight-forwarder-job-costing-excel)** — *Which freight bookings are actually profitable?* Reconcile booking revenue, COGS, bank fees, and container costs across mixed currencies.
+- **[cross-entity-logistics-console](https://github.com/HyVoid/cross-entity-logistics-console)** — *Which containers and clients generate real margin?* Consolidate customs clearance and fleet execution data into one container-level profitability view.
+- **[Multi-Currency-Trade-Financial-Analyzer](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer)** — *Which trade flows stay profitable after FX shifts?* Measure true cross-border trade profitability after currency effects.
+- **[b2b-pricing-landed-cost-excel-model](https://github.com/HyVoid/b2b-pricing-landed-cost-excel-model)** — *Which wholesale prices protect margin after freight, duties, and FX?* Build SKU-level landed costs, cost-to-serve, and pocket-margin waterfalls.
 
-## More Plug-and-Play Excel Decision Toolkits by Theseus Workshop
+### E-Commerce, Lean Manufacturing & Pricing Decisions
+- **[shopify-cash-flow-forecast-excel-toolkit](https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit)** — *Which inventory or ad orders will trigger a cash crunch in the next 12 weeks?* Connect Shopify sales, bank balances, ads, and inventory buys.
+- **[shopify-pnl-reconciliation-excel](https://github.com/HyVoid/shopify-pnl-reconciliation-excel)** — *Is each Shopify store genuinely profitable?* Reconcile multi-store sales, SKU-level COGS, shared OpEx, and bank statements into a trustworthy monthly P&L.
+- **[ecommerce-profit-calculator-excel](https://github.com/HyVoid/ecommerce-profit-calculator-excel)** — *Where is profit leaking across channels and currencies?* Reconstruct true order-level margin after payouts, shipping, payment fees, and commissions.
+- **[amazon-wbr-sqp-analytics-template](https://github.com/HyVoid/amazon-wbr-sqp-analytics-template)** — *Which products or keywords actually drove this week's shift?* Turn Amazon Seller Central SQP and Sellerboard exports into executive business reviews.
+- **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — *What is true SKU net margin after retailer deductions?* Reconcile PO-estimated vs. actual freight, duty, drayage, and remittance deductions.
+- **[food-manufacturing-cost-calculator-excel](https://github.com/HyVoid/food-manufacturing-cost-calculator-excel)** — *Which manufactured SKUs make money—and which destroy margin?* Allocate factory labor, utilities, overhead, and raw materials to every unit.
+- **[Flora-Pastry-Coffee-Shop-Operating-Control-System](https://github.com/HyVoid/Flora-Pastry-Coffee-Shop-Operating-Control-System)** — *Is the shop truly profitable after ingredients, labor, and overhead?* Connect recipe costing, sales, inventory usage, and cash flow.
+- **[custom-label-pricing-calculator](https://github.com/HyVoid/custom-label-pricing-calculator)** — *What should we quote at each quantity tier?* Model substrate square-inch costs, setup charges, and volume breaks against competitors.
+- **[Revenue-Management-Decision-Engine](https://github.com/HyVoid/Revenue-Management-Decision-Engine)** — *Is there enough real signal to change prices right now?* Govern pricing updates with guardrails that prevent unnecessary revenue volatility.
 
-If this free model saved you time, explore our broader catalog of **cost-friendly, ready-to-use Excel decision toolkits**—built to help small and mid-sized teams solve real commercial problems without expensive enterprise software:
-
-### Construction, Real Estate & Property Development
-- **[construction-job-costing-excel-template](https://github.com/HyVoid/construction-job-costing-excel-template)** — *Which contractor projects and clients are actually profitable after all real job costs?* Connect lead estimates, job execution, and actual costs in one contractor margin framework.
-- **[uk-residential-costing-software](https://github.com/HyVoid/uk-residential-costing-software)** — *Will this build still hit target margin once site logistics, waste, and trade rates shift?* Separate physical quantities from volatile trade rates to build reliable tender budgets and quotes.
-- **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** — *What is the maximum land price that keeps this development project bankable?* Screen land comps, construction costs, and profit-on-cost thresholds fast.
-- **[Multifamily-Value-Add-Acquisition-Model](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model)** — *Does this value-add property acquisition still create equity after renovation and debt costs?* Model multifamily returns across renovation and operating scenarios.
-- **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — *What is a property genuinely worth across different valuation methods?* Compare property valuations with tax and CapEx modeling built in.
-
-### Startup Finance, Cash Flow & FP&A
-- **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — *Why is cash always tight even when sales look fine?* Forecast rolling liquidity under changing operational assumptions.
-- **[3-statement-financial-model-excel](https://github.com/HyVoid/3-statement-financial-model-excel)** — *How do revenue, working capital, and debt flow across all three financial statements?* Link Income Statement, Balance Sheet, and Cash Flow in one integrated workbook.
-- **[saas-finance-mrr-burn-rate-excel](https://github.com/HyVoid/saas-finance-mrr-burn-rate-excel)** — *Can we cover this week's hiring, ads, and vendor bills before month-end close?* Track weekly cash burn pacing, MRR waterfalls, and budget variance.
-- **[Personal-Business-Dual-Track-Budget-Manager](https://github.com/HyVoid/Personal-Business-Dual-Track-Budget-Manager)** — *Where are personal and business finances getting tangled?* Separate personal and business cash flows into two clean tracks.
-- **[RTL_Loan_Sizer_Pricer](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer)** — *What loan structure holds up under different borrower and collateral scenarios?* Compare lending deals using risk-adjusted assumptions.
-- **[investment-pool-nav-excel-template](https://github.com/HyVoid/investment-pool-nav-excel-template)** — *What is each investor actually owed based on entry timing and current pool value?* Track pooled ownership accurately with NAV-based unit accounting.
-- **[family-loan-tracker-excel](https://github.com/HyVoid/family-loan-tracker-excel)** — *What is actually owed today after years of transfers and accrued interest?* Reconcile long-term loans and interest schedules transparently.
-
-### E-Commerce, Pricing & Retail Operations
-- **[ecommerce-profit-calculator-excel](https://github.com/HyVoid/ecommerce-profit-calculator-excel)** — *Which orders actually make money after shipping, fees, and currency leakage?* Reconstruct true order-level profitability across multi-channel sales.
-- **[shopify-cash-flow-forecast-excel-toolkit](https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit)** — *Which ad or inventory commitments will cause a cash crunch in the next 12 weeks?* Connect Shopify sales, bank balances, ad spend, and inventory purchasing.
-- **[shopify-pnl-reconciliation-excel](https://github.com/HyVoid/shopify-pnl-reconciliation-excel)** — *Is each Shopify storefront truly profitable after SKU costs and bank charges?* Reconcile multi-store exports against bank statements for a trustworthy monthly P&L.
-- **[amazon-wbr-sqp-analytics-template](https://github.com/HyVoid/amazon-wbr-sqp-analytics-template)** — *What actually moved the needle this week across products and keywords?* Turn Amazon SQP and Sellerboard exports into clean weekly business reviews.
-- **[b2b-pricing-landed-cost-excel-model](https://github.com/HyVoid/b2b-pricing-landed-cost-excel-model)** — *Which wholesale prices preserve margin once freight, duties, payment terms, and FX hit?* Build SKU-level landed cost and pocket-margin waterfalls.
-- **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — *What is true net SKU margin after retailer deductions and freight adjustments?* Reconcile PO estimates against actual landed costs and remittance deductions.
-- **[Revenue-Management-Decision-Engine](https://github.com/HyVoid/Revenue-Management-Decision-Engine)** — *Has enough real data changed to justify a price change?* Govern pricing decisions with guardrails that prevent erratic revenue swings.
-- **[custom-label-pricing-calculator](https://github.com/HyVoid/custom-label-pricing-calculator)** — *What should we quote at every order quantity tier to stay competitive and profitable?* Model substrate costs, setup fees, and volume breaks instantly.
-
-### Logistics, Manufacturing, Trade & Multi-Entity Operations
-- **[food-manufacturing-cost-calculator-excel](https://github.com/HyVoid/food-manufacturing-cost-calculator-excel)** — *Which SKUs actually make money after factory labor, utilities, and overhead?* Calculate true unit manufacturing costs per product.
-- **[Flora-Pastry-Coffee-Shop-Operating-Control-System](https://github.com/HyVoid/Flora-Pastry-Coffee-Shop-Operating-Control-System)** — *Is the café genuinely profitable after ingredients, labor, and daily overhead?* Connect recipe costing, inventory usage, sales, and cash flow.
-- **[freight-forwarder-job-costing-excel](https://github.com/HyVoid/freight-forwarder-job-costing-excel)** — *Which freight bookings actually earn margin after fees and FX conversion?* Track booking-level profitability across mixed-currency transactions.
-- **[cross-entity-logistics-console](https://github.com/HyVoid/cross-entity-logistics-console)** — *Which containers and clients are profitable across customs and fleet operations?* Consolidate clearance and transport data into one container margin view.
-- **[Multi-Currency-Trade-Financial-Analyzer](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer)** — *Which cross-border trade flows remain profitable after currency effects?* Measure true multi-currency trade margins.
-- **[multi-entity-expense-allocation](https://github.com/HyVoid/multi-entity-expense-allocation)** — *Are shared supplier invoices split fairly across legal entities and assets?* Allocate shared costs with clear, auditable rules.
-- **[assisted-living-cost-allocation-excel](https://github.com/HyVoid/assisted-living-cost-allocation-excel)** — *How much of each facility's margin is real performance vs. corporate overhead allocation?* Reconcile unit-level margins cleanly to company totals.
-- **[travel-agency-accounting-excel-template](https://github.com/HyVoid/travel-agency-accounting-excel-template)** — *Which tour bookings actually generate net profit and positive cash after supplier bills?* Track per-booking job costs, AR/AP, and multi-currency cash flow.
+### Cost Allocation, Multi-Entity Governance & Service Operations
+- **[multi-entity-expense-allocation](https://github.com/HyVoid/multi-entity-expense-allocation)** — *Are shared bills allocated fairly across entities?* Distribute supplier invoices across legal entities and operating assets using auditable allocation rules.
+- **[assisted-living-cost-allocation-excel](https://github.com/HyVoid/assisted-living-cost-allocation-excel)** — *How much margin is real vs. corporate cost allocation?* Allocate shared expenses across facilities while keeping full transaction traceability.
+- **[travel-agency-accounting-excel-template](https://github.com/HyVoid/travel-agency-accounting-excel-template)** — *Which tour bookings produce real net profit and cash?* Track per-booking job costs, margins, AR/AP settlements, and multi-currency cash flow.
 
 ---
 
 ### Scope & Financial Disclaimer
-*This workbook and browser simulator are commercial planning and decision-support tools—not statutory accounting software, certified tax/legal advice, payroll software, or a formal investment valuation. Always validate local tax, employer contribution, and accounting compliance rules with a qualified professional.*
+*This workbook and web simulator are commercial decision-support and financial planning tools—not statutory accounting software, certified tax or legal advice, payroll processing software, or formal investment valuation. Do not use them as a substitute for GAAP/IFRS financial reporting or local regulatory compliance. Always verify tax, payroll, and legal assumptions with a qualified professional.*
 
 ## License
 
-Released under the **[Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0)**. See the repository's [LICENSE](LICENSE) file for full details.
+Distributed under the **Apache License 2.0**. See the repository's `LICENSE` file or the [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0) for full details.
