@@ -16,14 +16,15 @@ import {
   Clock,
   Menu,
   X,
-  ChevronRight,
+  FileSpreadsheet,
 } from 'lucide-react';
 
 interface SidebarProps {
   onOpenCsvModal: () => void;
+  onOpenExcelModal: () => void;
 }
 
-export const Sidebar: React.FC<SidebarProps> = ({ onOpenCsvModal }) => {
+export const Sidebar: React.FC<SidebarProps> = ({ onOpenCsvModal, onOpenExcelModal }) => {
   const {
     state,
     activeTab,
@@ -248,6 +249,19 @@ export const Sidebar: React.FC<SidebarProps> = ({ onOpenCsvModal }) => {
             </div>
             <span className="text-[var(--color-primary)] font-semibold">{lastSavedFormatted}</span>
           </div>
+
+          {/* Get Editable Excel Button (Layer 3 Trigger) */}
+          <button
+            onClick={() => {
+              onOpenExcelModal();
+              setIsMobileOpen(false);
+            }}
+            className="w-full px-3 py-2 text-[12px] font-semibold text-white bg-[var(--color-accent)] hover:brightness-110 active:scale-[0.98] rounded-[6px] transition-all flex items-center justify-center gap-1.5 shadow-xs"
+            title="Compare Web Simulator vs. Full 7-Tab Editable Excel Workbook"
+          >
+            <FileSpreadsheet className="w-3.5 h-3.5" />
+            <span>Get Editable Excel (.xlsx)</span>
+          </button>
 
           {/* Action Buttons */}
           <div className="grid grid-cols-2 gap-2">

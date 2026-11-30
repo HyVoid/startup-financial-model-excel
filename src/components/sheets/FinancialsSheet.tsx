@@ -2,9 +2,14 @@ import React, { useState } from 'react';
 import { useModel } from '../../context/ModelContext';
 import { InsightBlock } from '../common/InsightBlock';
 import { StatusPill } from '../common/StatusPill';
+import { ContextualExcelBanner } from '../common/ContextualExcelBanner';
 import { Landmark, TrendingUp, AlertTriangle, ShieldCheck, DollarSign } from 'lucide-react';
 
-export const FinancialsSheet: React.FC = () => {
+interface FinancialsSheetProps {
+  onOpenExcelModal: () => void;
+}
+
+export const FinancialsSheet: React.FC<FinancialsSheetProps> = ({ onOpenExcelModal }) => {
   const { state, results } = useModel();
   const { assumptions } = state;
   const sym = assumptions.currencySymbol;
@@ -106,6 +111,9 @@ export const FinancialsSheet: React.FC = () => {
           </div>
         </div>
       </div>
+
+      {/* Layer 2: Contextual Aha-Moment Excel Trigger Banner */}
+      <ContextualExcelBanner onOpenExcelModal={onOpenExcelModal} />
 
       {/* 60-Month Financial Statement Ledger */}
       <div className="model-card overflow-hidden">

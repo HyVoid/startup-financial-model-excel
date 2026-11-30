@@ -4,6 +4,7 @@ import { ScenarioType } from '../../types/model';
 import { InsightBlock } from '../common/InsightBlock';
 import { StatusPill } from '../common/StatusPill';
 import { DataBar } from '../common/DataBar';
+import { ContextualExcelBanner } from '../common/ContextualExcelBanner';
 import {
   TrendingUp,
   Clock,
@@ -16,7 +17,11 @@ import {
   ChevronRight,
 } from 'lucide-react';
 
-export const DashboardSheet: React.FC = () => {
+interface DashboardSheetProps {
+  onOpenExcelModal: () => void;
+}
+
+export const DashboardSheet: React.FC<DashboardSheetProps> = ({ onOpenExcelModal }) => {
   const { state, results, setScenario, setActiveTab } = useModel();
   const { assumptions, funding } = state;
   const sym = assumptions.currencySymbol;
@@ -183,6 +188,9 @@ export const DashboardSheet: React.FC = () => {
           </div>
         </div>
       </div>
+
+      {/* Layer 2: Contextual Aha-Moment Excel Trigger Banner */}
+      <ContextualExcelBanner onOpenExcelModal={onOpenExcelModal} />
 
       {/* Block C: Annual Trajectory Matrix & Visual Bar Comparison */}
       <div className="model-card overflow-hidden">
