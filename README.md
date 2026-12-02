@@ -1,4 +1,4 @@
-[ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
+
 
 # Startup Financial Model Excel Template & 5-Year Unit Economics Calculator
 <img width="1920" height="790" alt="Startup Financial Model Excel Template Preview" src="https://github.com/user-attachments/assets/eee8e328-ec24-495c-b57e-c9ccbc42952b" />
@@ -8,13 +8,13 @@
 ![Platform: Browser + Microsoft Excel](https://img.shields.io/badge/Platform-Browser%20%2B%20Excel-2251FF)
 ![Updates: Continuously Maintained](https://img.shields.io/badge/Updates-Continuously%20Maintained-051C2C)
 
-**A complete, 100% unlocked 5-year (60-month) startup financial model Excel template and interactive unit economics calculator—Free / Pay What You Want, with ongoing free updates. Built for hands-on founders and small business operators who do not have a finance department—turning specialist FP&A logic into a simple, ready-to-use Excel workbook so you can forecast LTV/CAC payback, hiring costs, cash burn, and runway in 5 minutes without paying for bloated software.**
+**A complete, 100% unlocked 5-year (60-month) startup financial model Excel template and interactive unit economics calculator—Free / Pay What You Want, with ongoing free updates. Built for hands-on founders and small business operators who do not have a finance department—turning specialist advisory logic into a simple, ready-to-use Excel workbook so you can forecast LTV/CAC payback, hiring costs, cash burn, and runway in 5 minutes without paying for bloated software.**
 
-> ### Try It in 60 Seconds or Download the Complete Excel Workbook (Free / Pay What You Want)
+> ### Try It in 60 Seconds or Get the Complete Excel Workbook (Free / Pay What You Want)
 >
 > - 🌐 **[Launch the Free Browser Financial Simulator (No Signup)](https://hyvoid.github.io/startup-financial-model-excel/)** — Test your pricing, ad spend, and cash runway immediately in your browser with zero installation.
-> - 📥 **[Download the Full 60-Month Excel Workbook (.xlsx) — `$0` / Pay What You Want](https://theseusworkshop.com/l/rdeccv?utm_source=github&utm_medium=GitHub%20README)** — Get the complete, unlocked 7-tab Microsoft Excel model plus ongoing free updates. Type `$0` for full access, or pay whatever feels fair if it saves your weekend.
-> - 👀 **[Inspect All 7 Tabs in Google Sheets (Preview Only)](https://docs.google.com/spreadsheets/d/1J8vQPdZbmHpbDUisejPXzywPz8RJCImF/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)** — Explore the layout and logic before downloading *(see Excel compatibility note below)*.
+> - 📥 **[Get the Full 60-Month Excel Workbook (.xlsx) at Our Store — `$0` / Pay What You Want](https://theseusworkshop.com/l/rdeccv?utm_source=github&utm_medium=GitHub%20README)** — Instant download of the complete, unlocked 7-tab workbook plus automatic free update notifications. Enter `$0` for full access, or pay whatever feels fair if it saves your weekend.
+> - 💬 **[Store Checkout Not Convenient? Request a Free Link via GitHub Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions)** — Simply leave your **email address** and this **repository name (`startup-financial-model-excel`)** in our Discussions, and we will send you a free Google Sheets download link within **24 hours**.
 
 ---
 
@@ -28,7 +28,7 @@ When you are building a startup or running a small, growing business, you are pr
 
 Most practical operators start with a basic spreadsheet found online. The problem is not your math—it is that simple templates treat marketing, pricing, hiring, and bank cash as disconnected islands. That hides **three classic industry blind spots** that catch even smart, hardworking builders off guard.
 
-Once you see the simple commercial rules behind these three blind spots, you can run your numbers with the same clarity and confidence as a seasoned finance lead—in minutes, right inside plain Excel:
+Once you see the simple commercial rules behind these three blind spots, you can run your numbers with big-company clarity on a small-business budget—in minutes, right inside plain Excel:
 
 ### Blind Spot 1: The "100,000 Users" Illusion (Traffic Is Not Revenue)
 * **The Common Instinct:** *"If we ramp up our ad budget and reach 100,000 Monthly Active Users (MAU), revenue will take care of itself."*
@@ -55,7 +55,8 @@ Once you see the simple commercial rules behind these three blind spots, you can
   2. **Hidden Employer Payroll Taxes:** Many generic US templates completely omit mandatory **Employer Social Contributions & Payroll Taxes**—which routinely add **15% to 30%+** on top of base salaries across Europe and represent a major hidden cost worldwide.
 * **How This Workbook Makes It Simple:** Enter your local **Employer Contribution Rate** once, and the workbook automatically calculates your *fully burdened* hiring costs, separates accounting profit from real bank liquidity, and pinpoints the exact month and amount of your **minimum cash trough**.
 
-> **The Takeaway:** Professional financial clarity does not belong exclusively to big corporations with expensive FP&A teams. This workbook puts real industry decision logic into a clean, ready-to-use Excel file—so you can plug in your numbers, see the whole picture immediately, and feel completely in control of your next move.
+> **An Honest Boundary — What This Excel Model Can (and Cannot) Do:**  
+> We do not believe in hype or fake promises. **No Excel formula can prove your business assumptions are true—or guarantee that investors will write a check.** Real CAC, conversion rates, pricing power, and churn can only be validated by real customers in the market. What this workbook *does* give you is an honest, transparent early-warning engine: it turns your assumptions into linked cash reality so you can spot a fatal cash crunch 12 months before it hits your bank account.
 
 ---
 
@@ -88,9 +89,9 @@ You should not have to choose between broken DIY sheets and paying hundreds of d
 
 ---
 
-## 5-Minute Quick-Start: Build Your Complete 5-Year Forecast Today
+## 5-Minute Quick-Start: Build Your Complete 5-Year Plan Today
 
-No blank sheets. No finance jargon walls. You do not need to edit a single formula to get a complete, investor- and partner-ready 60-month plan:
+No blank sheets. No finance jargon walls. You do not need to edit a single formula to get a clear, defensible 60-month plan for yourself, your co-founders, or your investors:
 
 ### Step 1: Set Your Baseline (`01_Assumptions`)
 All editable inputs live on one clean control panel (strictly separated from automated formulas so you never accidentally break the model):
@@ -127,7 +128,7 @@ Here is a quick illustration using the workbook's built-in Base Case sample assu
 
 > 🚀 **Ready to get complete clarity on your next 5 years in under 5 minutes?**
 > 1. Test your numbers right now in the **[Free Interactive Web Simulator](https://hyvoid.github.io/startup-financial-model-excel/)**
-> 2. Download the full, unlocked **[60-Month Excel Workbook (.xlsx) — `$0` / Pay What You Want](https://theseusworkshop.com/l/rdeccv?utm_source=github&utm_medium=GitHub%20README)**
+> 2. Grab the full, unlocked **[60-Month Excel Workbook (.xlsx) at Our Store — `$0` / Pay What You Want](https://theseusworkshop.com/l/rdeccv?utm_source=github&utm_medium=GitHub%20README)** *(or leave your email + repo name in [GitHub Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions) for a free Google Sheets link within 24 hours)*
 
 ---
 
@@ -135,34 +136,41 @@ Here is a quick illustration using the workbook's built-in Base Case sample assu
 
 This dual-format (Browser + Excel) workbook is designed first and foremost for practical, hands-on people who want real decision power right now—without overpaying for complex tools:
 
-- **First-Time Founders & Hands-On Builders:** You know your product and customers, not corporate accounting—yet you still need to make smart calls on pricing, hiring, and fundraising *this week*. Get a clean, professional forecast ready in minutes and walk into partner, bank, or angel meetings with genuine confidence.
+- **First-Time Founders & Hands-On Builders:** You know your product and customers, not corporate accounting—yet you still need to make smart calls on pricing, hiring, and fundraising *this week*. Get a clean, defensible forecast ready in minutes and walk into partner, bank, or angel meetings with genuine confidence.
 - **Small & Growing Business Operators:** Ideal for lean teams operating without a dedicated finance department who want ready-to-use business analysis tools that deliver big decision wins on a small budget—no bloated software subscriptions required.
 - **European & Cross-Border Teams:** Stop patching US-centric spreadsheets that ignore mandatory employer social contributions. Model local payroll taxes (`Employer Contribution Rate`) and switch display currencies (`EUR`, `USD`, `GBP`, etc.) cleanly in seconds.
 - **Fractional CFOs, Advisors & Practical Learners:** Use a transparent, zero-circular-reference 60-month Excel architecture for fast client diagnostics, pitch deck stress-testing, or hands-on financial modeling practice.
 
 ---
 
-## Why This Complete Workbook Is Free (And What Theseus Workshop Stands For)
+## Why We Built This & Why It Is Free (Our Origin Story)
 
-At **[Theseus Workshop](https://theseusworkshop.com/?utm_source=github&utm_medium=GitHub%20README)**, we believe in one simple idea: **turning specialist, institutional-grade industry knowledge into simple, cost-friendly Excel tools that everyday operators can use right out of the box.**
+This workbook did not start as a throwaway marketing freebie. It grew out of a real advisory breakdown for an early-stage European startup aiming for **100k, 500k, and 1M users**. Like most hands-on founders, they initially thought they just needed a "5-year revenue forecast"—until we mapped out the operational reality connecting user milestones, paid ad budgets, European employer payroll taxes, and true bank liquidity.
 
-Small and mid-sized businesses face the exact same complex operational decisions as large enterprises—cash flow crunches, project cost overruns, hidden supply chain fees, margin leaks, and compliance allocations—but they should **never** have to pay thousands of dollars a year for complicated software bloated with features they do not need.
+Normally, that level of custom advisory modeling costs thousands of dollars—or pushes small teams into `$300/month` SaaS tools packed with bloated features they never touch.
 
-That is why we offer this **complete, 100% unlocked** Startup Financial Model on a **Free / Pay What You Want** basis—and continue maintaining and updating it over time:
+At **[Theseus Workshop](https://theseusworkshop.com/?utm_source=github&utm_medium=GitHub%20README)**, we exist to flip that equation: **turning specialist industry knowledge into simple, cost-friendly Excel tools that everyday operators can use right out of the box.**
 
-- **Zero Tricks, Zero Locked Tabs:** This is not a stripped-down "lite" demo. Enter **`$0`** on the download page to get the exact same full-featured, 7-tab Excel workbook completely free—plus ongoing updates as we improve it.
-- **Built to Earn Long-Term Trust:** We want to prove our craft by solving a real problem for you first. If this tool saves you a weekend of spreadsheet frustration and gives you real clarity, you can pay whatever feels fair—or simply remember **Theseus Workshop** the next time you need a ready-to-use Excel toolkit for another area of your business.
-- **One Practical Library for Your Whole Business:** Beyond startup forecasting, our store offers affordable, plug-and-play Excel decision toolkits across **Cash Flow Management**, **Construction & Contracting**, **Supply Chain & Logistics**, **Lean Production & E-Commerce Margin Control**, and **Compliance & Multi-Entity Cost Decisions**—built to help you do big things on a small budget.
+That is why we packaged this complete, **100% unlocked** framework as a **Free / Pay What You Want** toolkit—and continue maintaining and updating it over time:
+
+- **Zero Tricks, Zero Locked Tabs:** This is not a stripped-down "lite" demo. Enter **`$0`** on our store page to get the exact same full-featured, 7-tab Excel workbook completely free—plus ongoing updates as we improve it.
+- **Built to Earn Long-Term Trust:** We believe trust is earned by solving a real problem for you first. If this workbook saves you a weekend of spreadsheet headaches and gives you real clarity, you can pay whatever feels fair—or simply remember **Theseus Workshop** the next time you need an affordable, ready-to-use Excel toolkit for another area of your business.
+- **One Practical Library for Your Whole Business:** Beyond startup forecasting, our store offers simple, plug-and-play Excel decision toolkits across **Cash Flow Management**, **Construction & Contracting**, **Supply Chain & Logistics**, **Lean Production & E-Commerce Margin Control**, and **Compliance & Multi-Entity Cost Decisions**—built to help you do big things on a small budget.
 
 ---
 
-## Spreadsheet Preview & Compatibility Notes
+## How to Get the Workbook & Compatibility Notes
 
-Want to inspect all 7 tabs before downloading? **[Preview the Workbook in Google Sheets](https://docs.google.com/spreadsheets/d/1J8vQPdZbmHpbDUisejPXzywPz8RJCImF/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
+You have two easy ways to get this free toolkit:
+
+1. **Recommended — Get Instant Access at Our Store (`$0` / Pay What You Want):**  
+   Visit the **[Theseus Workshop Download Page](https://theseusworkshop.com/l/rdeccv?utm_source=github&utm_medium=GitHub%20README)** to download the complete, unlocked `.xlsx` workbook immediately (enter `$0` for free access, or support ongoing maintenance if you wish). Getting it through the store also ensures you automatically receive future free updates.
+2. **Alternative — Request a Free Google Sheets Link via GitHub Discussions (Within 24 Hours):**  
+   If going through our store checkout is not convenient for you, you are completely welcome to leave your **email address** and the **repository name (`startup-financial-model-excel`)** in our **[GitHub Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions)**. We will send you a free Google Sheets download link within **24 hours**.
 
 > **Important Compatibility Note (Please Read Before Opening):**
-> - **Requires Desktop Microsoft Excel (Microsoft 365 or Excel 2021+):** To keep calculations clean, fast, and hard to break, this workbook uses modern Excel dynamic-array functions (`SEQUENCE`, `SCAN`, `LET`, `LAMBDA`, `BYCOL`). Older versions (Excel 2016/2019), Apple Numbers, or LibreOffice may not evaluate all formulas properly.
-> - **About `#NAME?` Warnings in Google Sheets:** Viewing the preview link in Google Sheets (or uploading the `.xlsx` file to Google Drive) may show occasional `#NAME?` errors on modern Excel dynamic formulas. This is a normal Excel-to-Google limitation—simply **download and open the `.xlsx` file directly in desktop Microsoft Excel** for full, error-free functionality.
+> - **Best Experience in Desktop Microsoft Excel (Microsoft 365 or Excel 2021+):** To keep calculations clean, fast, and hard to break, this workbook uses modern Excel dynamic-array functions (`SEQUENCE`, `SCAN`, `LET`, `LAMBDA`, `BYCOL`). Older Excel versions (Excel 2016/2019), Apple Numbers, or LibreOffice may not evaluate all formulas properly.
+> - **If Accessing via Google Sheets (`#NAME?` Note):** Because Google Sheets does not natively support every modern Microsoft Excel dynamic-array function, viewing or editing the file inside Google Sheets may show occasional `#NAME?` errors. For complete, error-free calculations, simply download the file as `.xlsx` and open it directly in **desktop Microsoft Excel**.
 
 ---
 
@@ -170,12 +178,12 @@ Want to inspect all 7 tabs before downloading? **[Preview the Workbook in Google
 
 Even though this workbook is Free / Pay What You Want, we actively maintain and improve it based on real feedback from founders and small business operators:
 
-- **Ask a Modeling Question:** [Ask about growth assumptions, LTV/CAC, hiring costs, cash burn, or how to fit the model to your business](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ask a Modeling Question or Request a Free Download Link:** [Join Our GitHub Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Suggest an Improvement or New Tool:** [Request new scenarios, KPIs, or everyday business workflows you wish existed in Excel](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
 - **Report a Bug:** [Open a technical issue](https://github.com/HyVoid/startup-financial-model-excel/issues/new?template=bug-report.yml)
 - **Follow Release Notes:** [Track ongoing free product updates & improvements](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
-*Privacy Tip: When asking questions or reporting an issue, please mention the worksheet name and forecast month using sample/anonymized numbers. Never post real bank statements, payroll records, cap tables, or confidential financials publicly.*
+*Privacy Tip: When asking modeling questions or reporting an issue, please mention the worksheet name and forecast month using sample/anonymized numbers. Never post real bank statements, payroll records, cap tables, or confidential financials publicly.*
 
 ---
 
