@@ -265,9 +265,9 @@ Theseus Workshop turns established business and operational logic into practical
 
 If you are pairing your 5-year startup forecast with day-to-day liquidity control or adjacent financial planning stages, these related workbooks support the next steps in the workflow:
 
-- **[saas-finance-mrr-burn-rate-excel](https://github.com/HyVoid/saas-finance-mrr-burn-rate-excel)** — Track weekly cash burn pacing, MRR/ARR waterfalls, and payroll variance between monthly closes so execution stays aligned with your 5-year forecast.
+- **[SaaS-Weekly-Finance-Control](https://github.com/HyVoid/SaaS-Weekly-Finance-Control)** — Track weekly cash burn pacing, MRR/ARR waterfalls, and payroll variance between monthly closes so execution stays aligned with your 5-year forecast.
 - **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Manage short- and medium-term rolling bank liquidity as payment timing, receivables, and operating assumptions shift week to week.
-- **[3-statement-financial-model-excel](https://github.com/HyVoid/3-statement-financial-model-excel)** — Link P&L, Balance Sheet, working capital, and debt schedules in one integrated model when your business matures into formal balance-sheet or debt-financed planning.
+- **[3-statement-financial-forecast](https://github.com/HyVoid/3-statement-financial-forecast)** — Link P&L, Balance Sheet, working capital, and debt schedules in one integrated model when your business matures into formal balance-sheet or debt-financed planning.
 - **[Personal-Business-Dual-Track-Budget-Manager](https://github.com/HyVoid/Personal-Business-Dual-Track-Budget-Manager)** — Keep founder personal expenses and early-stage business cash flows cleanly separated before formal company payroll structures are in place.
 
 ---
