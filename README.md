@@ -9,11 +9,11 @@
 
 **A complete, 100% unlocked 5-year (60-month) startup financial model Excel template and unit economics workbook—available as Free / Pay What You Want (`$0+`).** Built for hands-on founders, small business operators, and cross-border teams working without a dedicated finance department, this 7-tab Excel workbook connects user acquisition, conversion, `LTV:CAC` payback, role-by-role hiring with statutory employer payroll taxes, monthly cash burn, and funding runway into one transparent model.
 
-> **Try the workflow:** [Open the Interactive Workflow Demo](https://hyvoid.github.io/startup-financial-model-excel/) — Explore a representative pricing, ad spend, unit economics, and cash runway walkthrough directly in your browser (no signup required). This browser trial demonstrates the product's problem-solving logic; it does not include the full 60-month schedules or analysis capabilities of the Excel workbook.
+> **Try the workflow:** [Open the Interactive Workflow Demo](https://hyvoid.github.io/startup-financial-model-excel/). Explore a representative pricing, ad spend, unit economics, and cash runway walkthrough directly in your browser (no signup required). This browser trial demonstrates the product's problem-solving logic; it does not include the full 60-month schedules or analysis capabilities of the Excel workbook.
 >
-> **Use the full Excel workbook:** [Get the 7-Tab Excel Workbook (`.xlsx`) — `$0` / Pay What You Want](https://theseusworkshop.com/l/rdeccv?utm_source=github&utm_medium=GitHub%20README) — Instant download of the complete, unlocked 60-month workbook plus automatic update notifications. Enter `$0` for full access, or contribute whatever feels fair.
+> **Use the full Excel workbook:** [Get the 7-Tab Excel Workbook (`.xlsx`) — `$0` / Pay What You Want](https://theseusworkshop.com/l/rdeccv?utm_source=github&utm_medium=GitHub%20README). Instant download of the complete, unlocked 60-month workbook plus automatic update notifications. Enter `$0` for full access, or contribute whatever feels fair.
 >
-> **Alternative delivery option:** If store checkout is not convenient, leave your **email address** and repository name (`startup-financial-model-excel`) in [GitHub Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions) to request a free Google Sheets download link within 24 hours.
+> **Alternative delivery option:** Prefer a Google Sheets copy? Leave your **email address** and repository name (`startup-financial-model-excel`) in [GitHub Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions) to request a free Google Sheets download link within 24 hours.
 
 ---
 
@@ -32,7 +32,7 @@ This product includes **one complete Excel workbook edition** (offered on a Free
 | **60-Month P&L & Cash Trough (`05_Monthly_Financials`)** | Simplified runway snapshot | Complete 60-month EBITDA, net income, monthly cash burn, ending bank balance, and automatic **Minimum Cash Trough** detection |
 | **Scenarios, Dilution & Exit Modeling (`06_Scenarios_Funding`)** | — | 1-click scenario toggle (`Conservative` / `Base` / `Optimistic`), funding gap sizing, equity dilution %, MOIC & IRR |
 | **Executive Dashboard (`07_Executive_Dashboard`)** | — | Ready-to-review annual rollups, KPI summaries, milestone dates, and liquidity health indicators |
-| **Access & Commercial Terms** | Free public browser trial (no signup) | Free / Pay What You Want (`$0+`) via [Theseus Workshop Store](https://theseusworkshop.com/l/rdeccv?utm_source=github&utm_medium=GitHub%20README) or Google Sheets download request via Discussions |
+| **Access & Commercial Terms** | Free public browser trial (no signup) | Free / Pay What You Want (`$0+`) via [the Workshop](https://theseusworkshop.com/l/rdeccv?utm_source=github&utm_medium=GitHub%20README) or Google Sheets download request via Discussions |
 
 **Compatibility Note (Important):**
 - **Recommended environment:** Desktop **Microsoft Excel (Microsoft 365 or Excel 2021+)**. The workbook uses modern dynamic-array functions (`SEQUENCE`, `SCAN`, `LET`, `LAMBDA`, `BYCOL`) for clean, zero-circular-reference calculations. Older Excel versions (2016/2019), Apple Numbers, and LibreOffice may not evaluate all formulas correctly.
@@ -254,12 +254,13 @@ This workbook is maintained and improved through practical use and user feedback
 
 ## About Theseus Workshop
 
-**Practical industry frameworks, simplified into everyday Excel tools.**
+**Practical Tools for Clearer Business Decisions.**
 
-Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
+Theseus Workshop turns recurring operational and industry logic into editable, unlocked Excel workbooks and operational guides. We build focused spreadsheet systems for teams and independent operators who need traceable calculations in familiar tools.
 
-- **Get this tool:** [Theseus Workshop Product Page](https://theseusworkshop.com/l/rdeccv?utm_source=github&utm_medium=GitHub%20README)
-- **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com/?utm_source=github&utm_medium=GitHub%20README)
+- **Get this workbook (Free / Pay What You Want):** [View 5-Year Startup Financial Model & Unit Economics Calculator in the Workshop](https://theseusworkshop.com/l/rdeccv?utm_source=github&utm_medium=GitHub%20README)
+- **Explore all nine domains on GitHub:** [Business Decision Toolbox](https://github.com/HyVoid/business-decision-toolbox)
+- **Publisher standards and background:** [About Theseus Workshop](https://github.com/HyVoid/HyVoid)
 
 ### Companion Tools
 
@@ -282,14 +283,19 @@ Repository documentation and web demo source code are distributed under the **Ap
 
 ---
 
-## Stay Connected with Theseus Workshop
+## Keep Thinking with Theseus Workshop
 
-This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+Every repository in Theseus Workshop documents the logic behind a recurring operational decision. Pick up where it helps most:
 
-If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+1. **Put this method to work:** [View 5-Year Startup Financial Model & Unit Economics Calculator in the Workshop](https://theseusworkshop.com/l/rdeccv?utm_source=github&utm_medium=GitHub%20README) to inspect workbook previews and download the unlocked, macro-free Excel workbook (Free / Pay What You Want).
+2. **Read the logic behind the numbers:** [Explore the Journal](https://blog.theseusworkshop.com/) for operational guides on calculation rules, assumptions, and decision trade-offs.
+3. **Look through other operational domains:** [Browse the Workshop](https://theseusworkshop.com/) to inspect editable workbooks and free starter sheets across nine domains. Buying is optional.
+4. **Follow for the long term:** [Subscribe by email](https://theseusworkshop.com/subscribe) or follow the [RSS feed](https://blog.theseusworkshop.com/feed.xml) for quiet notes on new operational guides, free starter sheets, and domain workbooks.
 
-1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
-2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
-3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+---
 
-Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your financial planning clearer, smoother, and more rewarding.
+**Theseus Workshop**  
+*Stay Curious. Choose Thoughtfully. Deliver Reliably.*
+
+Build the judgment everyday work rarely teaches.  
+**Keep thinking with Theseus Workshop.**
